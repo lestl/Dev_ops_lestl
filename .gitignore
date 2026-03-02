@@ -1,2 +1,5 @@
 .*__
 venv
+__pycache__
+*.ini
+alembic*
